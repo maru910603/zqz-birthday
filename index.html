@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的 6.3 生日主页</title>
+  <meta name="description" content="一个用 GitHub Pages 发布的 6.3 生日庆祝网页。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="main-title">
+      <p class="eyebrow">June 3 · Birthday Project</p>
+      <h1 id="main-title">🎂 ZQZ 的生日宇宙</h1>
+      <p id="birthday-message" class="subtitle">
+        把 6.3 写进 GitHub，也把快乐写进今天。
+      </p>
+
+      <div class="countdown" aria-label="距离生日的倒计时">
+        <article>
+          <strong id="days">00</strong>
+          <span>天</span>
+        </article>
+        <article>
+          <strong id="hours">00</strong>
+          <span>小时</span>
+        </article>
+        <article>
+          <strong id="minutes">00</strong>
+          <span>分钟</span>
+        </article>
+        <article>
+          <strong id="seconds">00</strong>
+          <span>秒</span>
+        </article>
+      </div>
+
+      <button id="wish-button" class="primary-button" type="button">
+        打开一条生日祝福
+      </button>
+
+      <p id="wish-text" class="wish-text" aria-live="polite">
+        愿你新的一岁，代码顺利，生活闪光，热爱一直在线。
+      </p>
+    </section>
+
+    <section class="cards" aria-label="生日愿望清单">
+      <article class="card">
+        <h2>✨ 今日主题</h2>
+        <p>快乐、自由、热烈、被爱。</p>
+      </article>
+      <article class="card">
+        <h2>🚀 新岁目标</h2>
+        <p>做一个能被朋友打开、收藏、转发的生日 GitHub 项目。</p>
+      </article>
+      <article class="card">
+        <h2>🌟 项目彩蛋</h2>
+        <p>每点击一次祝福按钮，都会刷新一句新的生日祝福。</p>
+      </article>
+    </section>
+
+    <footer>
+      <p>Made with 💛 on GitHub Pages · 6.3</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
